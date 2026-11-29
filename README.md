@@ -1,5 +1,19 @@
 # Starlight
 
+> [!WARNING]
+> **本项目已停止维护并归档（Archived）**
+>
+> Songloft 社区插件生态现已非常完善，形成了「官方底座 + 专精模块化插件」的协作体系，Starlight 原有的大部分功能均已有更活跃、更专精的替代方案。感谢大家一直以来的关注与使用！
+>
+> ### 推荐替代方案
+>
+> - **小爱智能音箱控制（MIoT）**：[songloft-plugin-miot](https://github.com/songloft-org/songloft-plugin-miot)（官方持续维护，支持多房间设备分组、法定节假日定时任务与外部搜索源接入）；如需 AI 问答接管可看 [mi-song-gpt](https://github.com/wyrt000/mi-song-gpt)，如需自定义语音口令扩展可看 [songloft-miot-helper](https://github.com/birdstudy-nj/songloft-miot-helper)。
+> - **LX Music 音源搜索与管理**：[lxmusic-plugin-release](https://github.com/fly818/lxmusic-plugin-release) 搭配 [音源猎手（lx-hunter）](https://github.com/zlyon/lx-hunter) 自动爬取、检测与灌入音源。
+> - **歌单导入与桥接**：[songloft-plugin-playlist-importer](https://github.com/0klaus0/songloft-plugin-playlist-importer)（主流平台歌单导入）、[lxbridge](https://github.com/youxikexue/lxbridge)（连接外部 `lxserver` 与 MIoT）、[songloft-plugin-lxbridge](https://github.com/NeoHeee/songloft-plugin-lxbridge)（本地 `.lxmc` 备份解析）。
+> - **更多插件**：前往社区插件市场 [songloft-store.lllh.de](https://songloft-store.lllh.de/) 或官方插件合集 [songloft.hanxi.cc/issues/4.html](https://songloft.hanxi.cc/issues/4.html) 浏览。
+>
+> 现有版本源码与历史 Release 将继续保留以供参考（仅「插件内置洛雪同步服务端」功能目前暂无完全等价替代，有需要可自行 Fork 维护）。
+
 Songloft JS 插件：把 **LX Music 音源 / 歌单同步**、**Songloft 曲库与歌单**、**小米智能音箱（MIoT）控制** 放在同一个 Web 界面里完成。
 
 | | |
